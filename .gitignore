@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# 贯穿示例 todo-cli 可能用到的 Node / Python 产物
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+*.log
+
+# 编辑器
+.idea/
+.vscode/
